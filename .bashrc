@@ -1,3 +1,4 @@
+# tmux based bashrc config functions
 jpalletizer() {
   PROJECT_DIR="$HOME/github/jacobi-robotics/palletizer"
   
